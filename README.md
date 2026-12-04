@@ -11,7 +11,7 @@
 
 ## Sobre o projeto
 
-O Atlas Minerário Brasil transforma dados abertos da Agência Nacional de Mineração (ANM) em mapas interativos que rodam direto no navegador. A ideia é facilitar a leitura de quem tem direitos minerários onde, em que fase está cada processo e qual substância é objeto de cada título.
+O Atlas Minerário Nordeste transforma dados abertos da Agência Nacional de Mineração (ANM) em mapas interativos que rodam direto no navegador. A ideia é facilitar a leitura de quem tem direitos minerários onde, em que fase está cada processo e qual substância é objeto de cada título.
 
 O projeto une duas áreas: **mineração** (interpretação dos processos e das fases) e **análise de dados geoespaciais** (Python, GeoPandas e Folium).
 
@@ -78,7 +78,7 @@ Distribuído sob a licença MIT. Veja o arquivo `LICENSE`.
 
 ## Autor
 
-**Seu Nome**
+**Hellyne Andrade**
 [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL) · [GitHub](https://github.com/SEU-USUARIO)
 
 ---
