@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/33977218/README.md)
-# Atlas Minerário Brasil
+# Atlas Minerário Nordeste
 
 **Mapa interativo dos processos minerários da ANM, por estado, fase e substância.**
 
